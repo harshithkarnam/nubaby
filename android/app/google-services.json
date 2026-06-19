@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68729835831",
+    "project_id": "ai-powered-baby-meal-tracker",
+    "storage_bucket": "ai-powered-baby-meal-tracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68729835831:android:3cedc038ac4298adce0ab2",
+        "android_client_info": {
+          "package_name": "com.antigravity.baby_meal_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcqIhqwyUPKZ5VvTBvBBeSUIJ_TWDsELI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

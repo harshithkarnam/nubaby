@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ai-powered-baby-meal-tracker",
+          "appId": "1:68729835831:android:3cedc038ac4298adce0ab2",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ai-powered-baby-meal-tracker",
+          "configurations": {
+            "android": "1:68729835831:android:3cedc038ac4298adce0ab2",
+            "ios": "1:68729835831:ios:3d643a151814d6ebce0ab2",
+            "macos": "1:68729835831:ios:3d643a151814d6ebce0ab2",
+            "web": "1:68729835831:web:0d8f005a9bd97ed9ce0ab2",
+            "windows": "1:68729835831:web:5f6d753766548345ce0ab2"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "nubaby",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
